@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DesignLens · Contrast checker</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><i></i>DesignLens</strong><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG 2.2 guide ↗</a></header>
+<main>
+<p class="tag">01 &nbsp; / &nbsp; ACCESSIBILITY</p>
+<h1>Contrast checker</h1>
+<p>Test a color pair, preview your text and find a shade that passes.</p>
+<section>
+<div class="card">
+<div class="pair">
+<label>Text<span><input id="ink" type="color" value="#7061df" aria-label="Text color picker"><input aria-label="Text hex code" id="fg" maxlength="7" spellcheck="false"></span></label>
+<button id="swap" aria-label="Swap colors" title="Swap colors">⇄</button>
+<label>Background<span><input id="paper" type="color" value="#f6f5ff" aria-label="Background color picker"><input aria-label="Background hex code" id="bg" maxlength="7" spellcheck="false"></span></label>
+</div>
+<div aria-live="polite"><div id="score"></div><div id="checks"></div><p id="hint"></p></div>
+<button id="fix"></button>
+</div>
+<div class="card sample">
+<div id="preview"><b>Aa</b><h2 id="headline"></h2><div>Good contrast helps more people read your work.</div></div>
+<label>Preview text<input id="copy" value="Design for everyone" maxlength="80"></label>
+</div>
+</section>
+<footer><small>Solid sRGB colors only. Scores are truncated to two decimals.</small><button id="save">Download report ↓</button></footer>
+</main><script src="contrast.js"></script><script src="app.js"></script></html>
